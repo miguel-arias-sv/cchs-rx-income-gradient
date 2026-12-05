@@ -1,0 +1,11 @@
+step,n_unweighted
+"All respondents, CCHS 2022 PUMF",67079
+Ten provinces (territories excluded),65130
+Aged 18+ (analysis population),61471
+"  had a prescription, past 12 months (PCN_05 = yes)",46360
+  no prescription (excluded: outcome not asked),14773
+  prescription question not stated (excluded),338
+Prescription holders with the outcome stated,46360
+  ... and national income quintile stated,45729
+  ... and every control stated = ESTIMATION SAMPLE,39724
+  ... and drug insurance yes/no stated (insurance models),38802

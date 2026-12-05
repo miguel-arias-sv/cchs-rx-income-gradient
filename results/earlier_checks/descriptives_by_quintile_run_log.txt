@@ -1,0 +1,21 @@
+Main file: (67079, 255)
+Replicates: 1000
+Sample (18+, Rx, provinces): 46360  cases: 4195
+Weight matrix: (46360, 1001)
+Flags: 0 cells below 30 cases
+Missing income quintile in sample: 631
+group                          Q1      Q2      Q3      Q4      Q5      All
+statistic                                                                 
+population_thousands       4040.1  4175.2  4068.0  4108.9  4213.5  20743.4
+nonadherence                 15.1    11.5     9.9     6.6     5.9      9.8
+no_drug_insurance            32.2    22.5    17.3    12.8    11.8     19.3
+nonadherence_if_insured      12.4     9.1     7.4     5.4     4.5      7.5
+nonadherence_if_uninsured    20.2    20.4    20.9    13.9    15.0     18.9
+age_65_plus                  40.6    34.1    29.4    22.4    20.7     29.3
+female                       60.5    56.5    54.4    53.9    52.3     55.4
+hh_postsecondary             59.0    73.5    81.9    86.0    90.4     78.3
+diabetes                     14.6    13.9    10.9     8.6     7.7     11.1
+high_blood_pressure          34.1    29.3    27.9    24.8    23.4     27.8
+immigrant                    29.5    29.7    25.2    23.6    20.6     25.6
+visible_minority             24.1    24.0    20.3    19.1    16.8     20.7
+no_regular_provider          10.7     7.6     7.8     8.2     7.2      8.3

@@ -1,0 +1,26 @@
+# Survey microdata: never commit (Statistics Canada terms)
+data/*
+!data/README.md
+*.dta
+*.zip
+*.sav
+*.sas7bdat
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets and local settings
+.env
+.env.*
+
+# Office temp files and OS / Google Drive clutter
+~$*
+.~lock.*
+.DS_Store
+Thumbs.db
+desktop.ini

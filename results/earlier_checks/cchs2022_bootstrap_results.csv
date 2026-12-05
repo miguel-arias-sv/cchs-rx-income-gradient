@@ -1,0 +1,36 @@
+sample,estimate,value,bootstrap_se,ci95_low,ci95_high,cv_percent,n_respondents,n_cases,release_flag,unit
+"all ages 12+ with a prescription, provinces",overall,9.7509,0.2423,9.2759,10.2259,2.4852,47956,4333,OK,percent
+"all ages 12+ with a prescription, provinces",quintile_1,15.1459,0.7254,13.7242,16.5676,4.7891,9661,1325,OK,percent
+"all ages 12+ with a prescription, provinces",quintile_2,11.7187,0.6683,10.4088,13.0286,5.7029,9920,1005,OK,percent
+"all ages 12+ with a prescription, provinces",quintile_3,9.5561,0.5899,8.3998,10.7124,6.1735,9159,773,OK,percent
+"all ages 12+ with a prescription, provinces",quintile_4,6.4456,0.4063,5.6492,7.2421,6.3042,9125,608,OK,percent
+"all ages 12+ with a prescription, provinces",quintile_5,5.751,0.3998,4.9674,6.5347,6.9521,9404,524,OK,percent
+"all ages 12+ with a prescription, provinces",concentration_index,-0.1978,0.0141,-0.2254,-0.1702,7.1194,47269,4235,OK,index/ratio/pp
+"all ages 12+ with a prescription, provinces",erreygers_index,-0.0767,0.0059,-0.0883,-0.0651,7.7249,47269,4235,OK,index/ratio/pp
+"all ages 12+ with a prescription, provinces",gap_Q1_minus_Q5_pp,9.3949,0.8442,7.7403,11.0495,8.9854,47269,4235,OK,index/ratio/pp
+"all ages 12+ with a prescription, provinces",ratio_Q1_over_Q5,2.6336,0.2291,2.1846,3.0826,8.6983,47269,4235,OK,index/ratio/pp
+"all ages 12+ with a prescription, provinces",has_drug_insurance,7.4783,0.2517,6.9849,7.9717,3.3661,37522,2586,OK,percent
+"all ages 12+ with a prescription, provinces",no_drug_insurance,18.8598,0.7682,17.3542,20.3654,4.073,9255,1585,OK,percent
+"all ages 12+ with a prescription, provinces",insurance_gap_no_minus_yes_pp,11.3815,0.8302,9.7543,13.0088,7.2946,47269,4235,OK,index/ratio/pp
+"all ages 12+ with a prescription, provinces",age_12_17,8.2647,1.0213,6.2629,10.2664,12.3575,1596,138,OK,percent
+"all ages 12+ with a prescription, provinces",age_18_34,14.3983,0.7884,12.8531,15.9436,5.4756,5613,825,OK,percent
+"all ages 12+ with a prescription, provinces",age_35_49,11.3056,0.6116,10.1068,12.5045,5.41,7904,952,OK,percent
+"all ages 12+ with a prescription, provinces",age_50_64,10.0747,0.4815,9.131,11.0184,4.7791,12201,1335,OK,percent
+"all ages 12+ with a prescription, provinces",age_65_plus,5.1041,0.2319,4.6496,5.5586,4.5432,20642,1083,OK,percent
+"adults 18+ with a prescription, provinces",overall,9.8199,0.2472,9.3354,10.3044,2.5173,46360,4195,OK,percent
+"adults 18+ with a prescription, provinces",quintile_1,15.1393,0.7374,13.6941,16.5846,4.8705,9475,1292,OK,percent
+"adults 18+ with a prescription, provinces",quintile_2,11.5323,0.6766,10.2062,12.8583,5.8666,9603,959,OK,percent
+"adults 18+ with a prescription, provinces",quintile_3,9.8664,0.6176,8.6559,11.0768,6.2595,8813,753,OK,percent
+"adults 18+ with a prescription, provinces",quintile_4,6.6184,0.423,5.7892,7.4475,6.3919,8708,588,OK,percent
+"adults 18+ with a prescription, provinces",quintile_5,5.8513,0.4102,5.0473,6.6552,7.0102,9130,515,OK,percent
+"adults 18+ with a prescription, provinces",concentration_index,-0.1919,0.0144,-0.2201,-0.1637,7.5065,45729,4107,OK,index/ratio/pp
+"adults 18+ with a prescription, provinces",erreygers_index,-0.075,0.0061,-0.0869,-0.0631,8.1114,45729,4107,OK,index/ratio/pp
+"adults 18+ with a prescription, provinces",gap_Q1_minus_Q5_pp,9.2881,0.8586,7.6051,10.971,9.2445,45729,4107,OK,index/ratio/pp
+"adults 18+ with a prescription, provinces",ratio_Q1_over_Q5,2.5874,0.2282,2.1401,3.0347,8.8201,45729,4107,OK,index/ratio/pp
+"adults 18+ with a prescription, provinces",has_drug_insurance,7.5143,0.2569,7.0109,8.0177,3.4182,36122,2488,OK,percent
+"adults 18+ with a prescription, provinces",no_drug_insurance,18.9176,0.7872,17.3747,20.4606,4.1612,9103,1552,OK,percent
+"adults 18+ with a prescription, provinces",insurance_gap_no_minus_yes_pp,11.4034,0.8524,9.7327,13.074,7.4746,45729,4107,OK,index/ratio/pp
+"adults 18+ with a prescription, provinces",age_18_34,14.3983,0.7884,12.8531,15.9436,5.4756,5613,825,OK,percent
+"adults 18+ with a prescription, provinces",age_35_49,11.3056,0.6116,10.1068,12.5045,5.41,7904,952,OK,percent
+"adults 18+ with a prescription, provinces",age_50_64,10.0747,0.4815,9.131,11.0184,4.7791,12201,1335,OK,percent
+"adults 18+ with a prescription, provinces",age_65_plus,5.1041,0.2319,4.6496,5.5586,4.5432,20642,1083,OK,percent

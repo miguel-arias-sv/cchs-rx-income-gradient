@@ -1,0 +1,48 @@
+Main file: 67079 rows, 255 columns
+Sum of WTS_M: 33,099,725
+Zip members: ['bsw.dta']
+Bootstrap file: 67079 rows, 1002 columns
+First columns: ['ADM_RNO', 'fwgt', 'BSW1', 'BSW2', 'BSW3', 'BSW4']  last: ['BSW998', 'BSW999', 'BSW1000']
+Merge key ADM_RNO: main ids missing from bootstrap file = 0
+Number of bootstrap replicate weights found: 1000
+Replicate weight sums: min 33,094,949  max 33,102,183  (WTS_M sum 33,099,725)
+Smallest replicate weight: 0.037164  | any NaN: False
+People with a prescription (pcndgcra 1 or 2): 47956  | cases: 4333
+
+RESULTS (percent unless noted):
+                                     sample                      estimate  value  bootstrap_se  ci95_low  ci95_high  n_cases release_flag
+all ages 12+ with a prescription, provinces                       overall  9.751         0.242     9.276     10.226     4333           OK
+all ages 12+ with a prescription, provinces                    quintile_1 15.146         0.725    13.724     16.568     1325           OK
+all ages 12+ with a prescription, provinces                    quintile_2 11.719         0.668    10.409     13.029     1005           OK
+all ages 12+ with a prescription, provinces                    quintile_3  9.556         0.590     8.400     10.712      773           OK
+all ages 12+ with a prescription, provinces                    quintile_4  6.446         0.406     5.649      7.242      608           OK
+all ages 12+ with a prescription, provinces                    quintile_5  5.751         0.400     4.967      6.535      524           OK
+all ages 12+ with a prescription, provinces           concentration_index -0.198         0.014    -0.225     -0.170     4235           OK
+all ages 12+ with a prescription, provinces               erreygers_index -0.077         0.006    -0.088     -0.065     4235           OK
+all ages 12+ with a prescription, provinces            gap_Q1_minus_Q5_pp  9.395         0.844     7.740     11.049     4235           OK
+all ages 12+ with a prescription, provinces              ratio_Q1_over_Q5  2.634         0.229     2.185      3.083     4235           OK
+all ages 12+ with a prescription, provinces            has_drug_insurance  7.478         0.252     6.985      7.972     2586           OK
+all ages 12+ with a prescription, provinces             no_drug_insurance 18.860         0.768    17.354     20.365     1585           OK
+all ages 12+ with a prescription, provinces insurance_gap_no_minus_yes_pp 11.382         0.830     9.754     13.009     4235           OK
+all ages 12+ with a prescription, provinces                     age_12_17  8.265         1.021     6.263     10.266      138           OK
+all ages 12+ with a prescription, provinces                     age_18_34 14.398         0.788    12.853     15.944      825           OK
+all ages 12+ with a prescription, provinces                     age_35_49 11.306         0.612    10.107     12.504      952           OK
+all ages 12+ with a prescription, provinces                     age_50_64 10.075         0.481     9.131     11.018     1335           OK
+all ages 12+ with a prescription, provinces                   age_65_plus  5.104         0.232     4.650      5.559     1083           OK
+  adults 18+ with a prescription, provinces                       overall  9.820         0.247     9.335     10.304     4195           OK
+  adults 18+ with a prescription, provinces                    quintile_1 15.139         0.737    13.694     16.585     1292           OK
+  adults 18+ with a prescription, provinces                    quintile_2 11.532         0.677    10.206     12.858      959           OK
+  adults 18+ with a prescription, provinces                    quintile_3  9.866         0.618     8.656     11.077      753           OK
+  adults 18+ with a prescription, provinces                    quintile_4  6.618         0.423     5.789      7.448      588           OK
+  adults 18+ with a prescription, provinces                    quintile_5  5.851         0.410     5.047      6.655      515           OK
+  adults 18+ with a prescription, provinces           concentration_index -0.192         0.014    -0.220     -0.164     4107           OK
+  adults 18+ with a prescription, provinces               erreygers_index -0.075         0.006    -0.087     -0.063     4107           OK
+  adults 18+ with a prescription, provinces            gap_Q1_minus_Q5_pp  9.288         0.859     7.605     10.971     4107           OK
+  adults 18+ with a prescription, provinces              ratio_Q1_over_Q5  2.587         0.228     2.140      3.035     4107           OK
+  adults 18+ with a prescription, provinces            has_drug_insurance  7.514         0.257     7.011      8.018     2488           OK
+  adults 18+ with a prescription, provinces             no_drug_insurance 18.918         0.787    17.375     20.461     1552           OK
+  adults 18+ with a prescription, provinces insurance_gap_no_minus_yes_pp 11.403         0.852     9.733     13.074     4107           OK
+  adults 18+ with a prescription, provinces                     age_18_34 14.398         0.788    12.853     15.944      825           OK
+  adults 18+ with a prescription, provinces                     age_35_49 11.306         0.612    10.107     12.504      952           OK
+  adults 18+ with a prescription, provinces                     age_50_64 10.075         0.481     9.131     11.018     1335           OK
+  adults 18+ with a prescription, provinces                   age_65_plus  5.104         0.232     4.650      5.559     1083           OK
