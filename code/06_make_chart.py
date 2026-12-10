@@ -8,7 +8,7 @@ import argparse
 import matplotlib.pyplot as plt
 import pandas as pd
 
-BLUE, ORANGE = "#257de0", "#f47230"          # categorical slots 1-2 (validated adjacent pair)
+GREY, RED = "#9c8d88", "#8d1216"             # comparison series, highlighted series (portfolio palette)
 TEXT, TEXT2, GRID = "#191919", "#666666", "#e6e6e6"
 
 
@@ -47,11 +47,11 @@ def main():
     a = ap.parse_args()
     est = pd.read_csv(a.est)
     fig, axes = plt.subplots(1, 2, figsize=(10, 4.2), sharey=True)
-    panel(axes[0], est, [("M1 raw", "Raw gap", BLUE, "o"),
-                         ("M3 Equation (1), MAIN", "Adjusted, Equation (1)", ORANGE, "s")],
+    panel(axes[0], est, [("M1 raw", "Raw gap", GREY, "o"),
+                         ("M3 Equation (1), MAIN", "Adjusted, Equation (1)", RED, "s")],
           "A. Raw and adjusted gaps")
-    panel(axes[1], est, [("I1 insured (NoIns = 0)", "Insured", BLUE, "o"),
-                         ("I2 uninsured (NoIns = 1)", "Uninsured", ORANGE, "s")],
+    panel(axes[1], est, [("I1 insured (NoIns = 0)", "Insured", RED, "o"),
+                         ("I2 uninsured (NoIns = 1)", "Uninsured", GREY, "s")],
           "B. Adjusted gaps by reported drug coverage")
     axes[0].set_ylabel("Gap vs income quintile 5 (percentage points)", fontsize=9, color=TEXT2)
     fig.text(0.01, 0.01, "Points: weighted LPM estimates; bars: 95% CIs from 1,000 bootstrap weights. "

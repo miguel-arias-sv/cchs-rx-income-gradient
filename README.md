@@ -1,3 +1,5 @@
+<p><img src="assets/maple-leaf.svg" width="56" alt=""></p>
+
 # Who Skips Prescriptions Because of Cost?
 
 **The income gradient in cost-related prescription non-adherence in Canada, 2022**
